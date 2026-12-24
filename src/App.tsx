@@ -23,16 +23,23 @@ type ThemeToggleProps = {
 };
 
 const cookware: CookwareItem[] = [
-    { id: 1, name: "प्रेशर कुकर" },
-    { id: 2, name: "कढई" },
-    { id: 3, name: "तवा" },
-    { id: 4, name: "पातेले" },
-    { id: 5, name: "डाव" },
-    { id: 6, name: "पोळपाट" },
-    { id: 7, name: "लाटणे" },
-    { id: 8, name: "ताट" },
-    { id: 9, name: "वाटी" },
-    { id: 10, name: "चमचा" }
+    { id: 1, name: "शेगडी" },
+    { id: 2, name: "खुर्प" },
+    { id: 3, name: "लहान बोगन" },
+    { id: 4, name: "मोठ बोगन" },
+    { id: 5, name: "चटया" },
+    { id: 6, name: "तगारी" },
+    { id: 7, name: "लहान कढाई" },
+    { id: 8, name: "मोठी कढाई" },
+    { id: 9, name: "तावढा" },
+    { id: 10, name: "झाकण" },
+    { id: 11, name: "रोटी शेगडी" },
+    { id: 12, name: "बदली" },
+    { id: 13, name: "भात चमचा" },
+    { id: 14, name: "वरण काढणी" },
+    { id: 15, name: "झारा" },
+    { id: 16, name: "जिलेबी कढाई" },
+    { id: 17, name: "साबळ" }
 ];
 
 function ThemeToggle({ darkMode, onToggle }: ThemeToggleProps) {
