@@ -38,6 +38,10 @@ const cookware: CookwareItem[] = [
     { id: 13, name: "वरण काढणी" },
     { id: 14, name: "झारा" },
     { id: 15, name: "जिलेबी कढाई" },
+    { id: 16, name: "लहान बोगन" },
+    { id: 17, name: "मोठ बोगन" },
+    { id: 18, name: "लहान कढाई" },
+    { id: 19, name: "मोठी कढाई" }
 ];
 
 function ThemeToggle({ darkMode, onToggle }: ThemeToggleProps) {
